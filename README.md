@@ -41,7 +41,9 @@ Modelli:
 ```
 index.html          pagina unica
 styles.css          stile e adattamento a telefono e computer
-js/app.js           interfaccia: scheda SVG, comandi, pannello proprieta
+js/shared.js        stato, costanti e utilità comuni
+js/board.js         disegno della scheda SVG e valori in tempo reale
+js/app.js           comandi, pannello proprietà, esercizi, finestre modali
 js/exercises.js     esercizi guidati e relativi controlli
 js/sim/solver.js    motore di simulazione
 tests/solver.test.mjs  test del motore (Node, nessuna dipendenza)
